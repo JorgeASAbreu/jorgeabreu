@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://mydomain.org/mysite/</loc>
+         <loc>https://JorgeASAbreu.github.io/jorgeabreu/</loc>
          <lastmod>2026-07-28</lastmod>
     </url>
     <url>
-         <loc>https://mydomain.org/mysite/blog/</loc>
+         <loc>https://JorgeASAbreu.github.io/jorgeabreu/blog/</loc>
          <lastmod>2026-07-28</lastmod>
     </url>
     <url>
-         <loc>https://mydomain.org/mysite/blog/ideias_posts/</loc>
+         <loc>https://JorgeASAbreu.github.io/jorgeabreu/blog/ideias_posts/</loc>
          <lastmod>2026-07-28</lastmod>
     </url>
 </urlset>
