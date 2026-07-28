@@ -1,7 +1,7 @@
 ---
 date:
   created: 2024-01-01
-draft: true
+draft: false
 ---
 
 # 1. Errar faz partedo processo
