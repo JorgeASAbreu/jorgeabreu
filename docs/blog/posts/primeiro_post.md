@@ -1,7 +1,7 @@
 ---
 date:
   created: 2024-01-01
-draft: true
+draft: false
 ---
 
 # 1. Errar faz partedo processo
@@ -9,7 +9,7 @@ draft: true
 Nesta semana, identifiquei um erro nos primeiro processo do Trilha-dev, não teve como voltar e assistimos um tutorial para manupoular o `.gitignore
 `.
 
-# 2. Como apagasrt o que esta sendo monitorado `.git` sem apagar o arquivo
+# 2. Como apagar o que esta sendo monitorado `.git` sem apagar o arquivo
 
 Nesta semana, precebi que o meu porjeto não constava o arquivo `.gitignore` e eu já havia comitado alterações para o GitHub.
 
